@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Data Mahasiswa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Data Mahasiswa</h1>
+    <p id="status"></p>
+
+    <div class="card">
+      <form id="form-mhs">
+        <h2 id="judul-form">Tambah Mahasiswa</h2>
+
+        <div class="form-group">
+          <label for="nim">NIM</label>
+          <input type="text" id="nim" placeholder="Masukkan NIM..." required>
+          <p class="galat" id="galat-nim"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="nama">Nama Lengkap</label>
+          <input type="text" id="nama" placeholder="Masukkan nama lengkap..." required>
+          <p class="galat" id="galat-nama"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="prodi">Program Studi (boleh kosong)</label>
+          <input type="text" id="prodi" placeholder="Default: Sains Data">
+          <p class="galat" id="galat-prodi"></p>
+        </div>
+
+        <div class="btn-group">
+          <button type="submit" id="btn-simpan">Simpan</button>
+          <button type="button" id="btn-batal" hidden>Batal</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="card">
+      <h2>Daftar Mahasiswa</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>NIM</th>
+            <th>Nama</th>
+            <th>Prodi</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="isi-tabel"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
